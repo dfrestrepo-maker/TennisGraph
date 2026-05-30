@@ -1,0 +1,31 @@
+{
+  "jugadores": {
+    "Dan": {
+      "nombre": "Dan",
+      "nivel": "Principiante",
+      "sesiones": [
+        {
+          "id": 1,
+          "fecha": "2026-05-29",
+          "periodo": "2026-W22",
+          "golpes_practicados": {
+            "Primer Servicio": 3,
+            "Doble Falta": 2,
+            "Derecha": 3,
+            "Reves": 1,
+            "Volea": 5,
+            "Smash": 6,
+            "Globo": 1,
+            "Drop Shot": 4
+          },
+          "hizo_fisico": false,
+          "fisico": {},
+          "nota": ""
+        }
+      ],
+      "partidos": [],
+      "avances": [],
+      "comentarios_coach": []
+    }
+  }
+}
